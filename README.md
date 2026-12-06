@@ -170,3 +170,7 @@ EIS, laboratuvar ortamlarında batarya karakterizasyonu için kullanılan frekan
 ## ⚖️ Lisans
 
 Bu proje MIT Lisansı ile lisanslanmıştır. Detaylar için [`LICENSE`](./LICENSE) dosyasına bakınız.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
